@@ -59,6 +59,11 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
    "street": "Fakultätsstraße",
    "typ": "Wohnung",
    "count": 1
+  },
+  {
+   "street": "Am Hang",
+   "typ": "Haus",
+   "count": 1
   }
  ],
  "Quettingen": [
@@ -77,6 +82,11 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
   {
    "street": "Schäfershütte",
    "typ": "Haus",
+   "count": 1
+  },
+  {
+   "street": "Zschopaustraße",
+   "typ": "Wohnung",
    "count": 1
   }
  ],
@@ -109,6 +119,11 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
   {
    "street": "Winand-Rossi-Straße",
    "typ": "Haus",
+   "count": 1
+  },
+  {
+   "street": "Tempelhofer Straße",
+   "typ": "Wohnung",
    "count": 1
   }
  ]
